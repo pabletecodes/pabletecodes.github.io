@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Learning about Software Factories with Matt Pocock",
+    "url": "https://pabletecodes.substack.com/p/learning-about-software-factories",
+    "date": "2026-11-27T11:00:55.000Z",
+    "description": "I just completed Matt Pocock&#8217;s Software Factories for Real Engineers course. Here are my key learnings and takeaways."
+  },
+  {
+    "title": "How does a coding agent work?",
+    "url": "https://pabletecodes.substack.com/p/how-does-a-coding-agent-work",
+    "date": "2026-11-24T16:51:10.000Z",
+    "description": "You might have been using coding agents like Claude Code or Codex for a while now, but do you know how they work? How are they built? I decided to learn about it by building one &#128578;"
+  },
+  {
+    "title": "My first \"vibe coding\" session with the Windsurf Editor",
+    "url": "https://pabletecodes.substack.com/p/my-first-vibe-coding-session-with",
+    "date": "2025-03-20T08:50:24.000Z",
+    "description": "My experience trying and failing to solve a Real World&#8482;&#65039; bug using the Windsurf editor."
+  },
+  {
+    "title": "What Does \"Shotgun Surgery\" Smell Like? 🔫",
+    "url": "https://pabletecodes.substack.com/p/what-does-shotgun-surgery-smell-like",
+    "date": "2025-02-27T16:37:25.000Z",
+    "description": "Understand what the \"shotgun surgery\" code smell is, and how to fix it."
+  }
+]
