@@ -276,10 +276,22 @@ export const entries: Entry[] = [
     group: 'side',
     name: 'Pablete Codes',
     manual: true,
-    context: 'Blog and newsletter on clean code, refactoring and testing.',
+    context: 'Blog and newsletter on software craft and, lately, coding agents.',
     logo: '/logos/substack.png',
     url: 'https://pabletecodes.substack.com',
-    positions: [{ title: 'Writer', start: from(2024, 6), end: to(2025, 3) }],
+    positions: [
+      {
+        title: 'Writer',
+        start: from(2024, 6),
+        end: to(2025, 3),
+        highlights: ['Wrote about clean code, refactoring and testing.'],
+      },
+      {
+        title: 'Writer',
+        start: from(2026, 11),
+        highlights: ['Back to writing, now about coding agents and AI-assisted software development.'],
+      },
+    ],
   },
 
   {

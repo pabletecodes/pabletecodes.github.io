@@ -25,6 +25,6 @@ export const site = {
     // RSS feed read at build time. Point it to the new "Pablete Builds"
     // Substack once it exists; for now, the old one.
     feed: 'https://pabletecodes.substack.com/feed',
-    postCount: 5,
+    postCount: 4,
   },
 };
